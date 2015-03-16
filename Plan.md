@@ -6,7 +6,7 @@
 # Tasks
 1. Create game goal, prehistory, rules, world description.
 2. Describe control interface
-3-15. Game developing
-16. Find/Create music
-17. Find/Create graphics
-18. Connect social networks (Vk/Facebook/Twitter/etc.) 
+3. Game developing (10 tasks)
+13. Find/Create music
+14. Find/Create graphics
+15. Connect social networks (Vk/Facebook/Twitter/etc.) 
