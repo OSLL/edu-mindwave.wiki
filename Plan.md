@@ -12,7 +12,10 @@
 6. Develop game where character can move and jump
 7. Connect MindWave
 8. Create game menu
-9-10. Find/Create music
-11-12. Find/Create graphics
-13-14. Add animation
+9. Find/Create music part 1
+10. Find/Create music part 2
+11. Find/Create graphics part 1
+12. Find/Create graphics part 2
+13. Add animation part 1
+14. Add animation part 2
 15. Connect social networks (Vk/Facebook/Twitter/etc.) 
