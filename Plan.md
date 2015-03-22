@@ -4,9 +4,15 @@
 3. Implement simple program with using SpriteKit engine
 
 # Tasks
-1. Create game goal, prehistory, rules, world description.
-2. Describe control interface
-3. Game developing (10 tasks)
-13. Find/Create music
-14. Find/Create graphics
+1. Create game goal, prehistory, rules, world description
+2. Describe level construction
+3. Implement main objects (class Level, Character, etc.)
+4. Implement simple View-model
+5. Develop physics
+6. Develop game where character can move and jump
+7. Connect MindWave
+8. Create game menu
+9-10. Find/Create music
+11-12. Find/Create graphics
+13-14. Add animation
 15. Connect social networks (Vk/Facebook/Twitter/etc.) 
