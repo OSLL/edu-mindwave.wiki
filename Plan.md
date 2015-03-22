@@ -4,7 +4,7 @@
 3. Implement simple program with using SpriteKit engine
 
 # Tasks
-1. Create game goal, prehistory, rules, world description
+1. Create a goal of the game, prehistory, rules, world description
 2. Describe level construction
 3. Implement main objects (class Level, Character, etc.)
 4. Implement simple View-model
