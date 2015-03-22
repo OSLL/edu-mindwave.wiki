@@ -1,5 +1,5 @@
 # PreTasks
-1. Implement simple program with using Swift, Objective-C and MindWave
+1. Implement simple program using Swift, Objective-C and MindWave
 2. Study SpriteKit engine (tutorials, documentation)
 3. Implement simple program with using SpriteKit engine
 
